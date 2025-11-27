@@ -1,10 +1,11 @@
-
-FROM python:3.11-slim
+FROM python:3.10-slim
 
 WORKDIR /app
-COPY requirment.txt .
 
-RUN pip install --no-cache-dir -r requirment.txt
+# ⚠ corriger l'orthographe du fichier
+COPY requirements.txt .
+
+RUN pip install --no-cache-dir -r requirements.txt
 
 COPY app.py train_model.py ./
 COPY models ./models

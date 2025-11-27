@@ -20,7 +20,8 @@ def load_pickle(path: Path):
 
 
 print("🔹 Chargement du modèle, scaler et des noms de features...")
-model = load_pickle("model.pkl")
+model = load_pickle(MODELS_DIR / "model.pkl")
+
 scaler = load_pickle(MODELS_DIR / "scaler.pkl")
 feature_names = load_pickle(MODELS_DIR / "feature_names.pkl")
 
